@@ -462,7 +462,7 @@ writings.forEach((w) => {
   <div class="prose ${k.slug === "poetry" ? "poem" : ""}">${w.html}</div>
   <aside class="signoff" aria-label="About Blue and Green World">
     <p>The world isn't a line with two ends, black and white, us and them. It's round, and we're all on it together.</p>
-    <p class="signoff-slogan">The world isn't black and white. It's blue and green.</p>
+    <p class="signoff-slogan">Because the world's not black and white, it's blue and green.</p>
   </aside>
   ${subscribeBox(k.series ? `Get the next ${k.name} episode by email` : "Get new writing by email")}
   ${k.series ? `<p class="series-link">This article is part of the ${esc(k.name)}. <a href="/writings/${k.slug}/">See every ${esc(k.name)} article</a></p>` : ""}

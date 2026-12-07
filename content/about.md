@@ -1,6 +1,6 @@
 ---
 title: About
-tagline: The world isn't black and white. It's blue and green.
+tagline: Because the world's not black and white, it's blue and green.
 site_url: https://blueandgreenworld.com
 substack_url: https://blueandgreenworld.substack.com
 x: https://x.com/BlueGreenWorld
