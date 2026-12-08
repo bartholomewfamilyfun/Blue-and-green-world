@@ -1,8 +1,8 @@
 ---
-title: "Episode 3 Short: Their Skill Didn't Change. Who Owned It Did."
+title: "Episode 3 Short: AI & the Modern Professional: Lessons from Black Jockeys"
 date: "2026-12-08"
 release: "2026-12-08T11:00"
-youtube: "https://youtube.com/shorts/TBJYWxXhn6E"
+youtube: "https://youtube.com/shorts/7J9fQtPVwfE"
 series: "1865 Exercise"
 episode: 3
 draft: true

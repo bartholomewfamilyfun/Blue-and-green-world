@@ -2,7 +2,7 @@
 title: "Episode 3 Short: The Robots Aren't Coming for Your Job"
 date: "2026-12-11"
 release: "2026-12-11T17:00"
-youtube: "https://youtube.com/shorts/6gVIZlEfoIg"
+youtube: "https://youtube.com/shorts/z_mFTXYfL-o"
 series: "1865 Exercise"
 episode: 3
 draft: true

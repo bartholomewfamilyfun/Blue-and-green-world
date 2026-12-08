@@ -1,5 +1,5 @@
 ---
-title: "Episode 3 Short: Mississippi's 1865 Loophole Was Called Apprenticeship"
+title: "Episode 3 Short: AI Is Coming for Your First Job. Mississippi Tried This in 1865."
 date: "2026-12-07"
 release: "2026-12-07T17:00"
 youtube: "https://youtube.com/shorts/1FatSffq5Vk"

@@ -2,7 +2,7 @@
 title: "Episode 3 Short: Hey Google, Siri, Claude: The Porter Was the Original"
 date: "2026-12-09"
 release: "2026-12-09T11:00"
-youtube: "https://youtube.com/shorts/_aa41z1BvDc"
+youtube: "https://youtube.com/shorts/FndlRtum9jI"
 series: "1865 Exercise"
 episode: 3
 draft: true

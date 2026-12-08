@@ -1,8 +1,8 @@
 ---
-title: "Episode 3 Short: Why a Nurture Society Makes More Scientists"
+title: "Episode 3 Short: AI Could Give Us More Scientists, Not Fewer. Here's How."
 date: "2026-12-12"
 release: "2026-12-12T17:00"
-youtube: "https://youtube.com/shorts/sN78CX4QlwY"
+youtube: "https://youtube.com/shorts/O6IfjKXLT3E"
 series: "1865 Exercise"
 episode: 3
 draft: true

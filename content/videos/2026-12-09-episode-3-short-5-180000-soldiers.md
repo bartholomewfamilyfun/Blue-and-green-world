@@ -1,8 +1,8 @@
 ---
-title: "Episode 3 Short: Every Right We Have Was Won by Being Needed"
+title: "Episode 3 Short: What Happens to Our Rights When AI Doesn't Need Us?"
 date: "2026-12-09"
 release: "2026-12-09T17:00"
-youtube: "https://youtube.com/shorts/vpk6VW18UKA"
+youtube: "https://youtube.com/shorts/YYBIjqCMo90"
 series: "1865 Exercise"
 episode: 3
 draft: true

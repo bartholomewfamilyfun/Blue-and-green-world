@@ -1,8 +1,8 @@
 ---
-title: "Episode 3 Short: AI Can't Pass the Bar. It Doesn't Need To."
+title: "Episode 3 Short: One Lawyer, a Fleet of AI. Who's the Owner?"
 date: "2026-12-10"
 release: "2026-12-10T17:00"
-youtube: "https://youtube.com/shorts/yJwjyEFHYbI"
+youtube: "https://youtube.com/shorts/odSPiquDKHk"
 series: "1865 Exercise"
 episode: 3
 draft: true
