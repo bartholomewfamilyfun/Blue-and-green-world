@@ -1,0 +1,10 @@
+---
+title: "Episode 5 Short: Sudan's Genocide. Did It Reach Your Feed?"
+date: "2026-12-26"
+release: "2026-12-26T17:00"
+youtube: "https://youtube.com/shorts/eSn6gng7XAU"
+series: "1865 Exercise"
+episode: 5
+draft: true
+---
+<p>A Short from Episode 5 of The 1865 Exercise. Read the full article: <a href="/writings/episode-5-invisible-wall/">Episode 5: Mental Manipulation: America's Invisible Wall</a>.</p>
